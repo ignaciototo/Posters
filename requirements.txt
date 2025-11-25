@@ -1,0 +1,9 @@
+streamlit
+opencv-python-headless
+pillow
+numpy
+requests
+joblib
+pandas
+altair
+scikit-learn
